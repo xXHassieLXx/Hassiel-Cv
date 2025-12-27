@@ -1,0 +1,53 @@
+{
+  "title": "Víctor Hassiel Ávila - CV Web",
+  "author": "Víctor Hassiel Ávila Monjaraz",
+  "version": "1.0.0",
+  "description": "Curriculum Vitae Web profesional para estudiante de Ingeniería en Software",
+  "keywords": ["cv", "curriculum", "portfolio", "ingeniero", "software", "desarrollo"],
+  "language": "es",
+  "personalInfo": {
+    "fullName": "Víctor Hassiel Ávila Monjaraz",
+    "title": "Estudiante de Ingeniería en Software",
+    "location": "León, Guanajuato",
+    "zipCode": "37109",
+    "phone": "477 334 3253",
+    "email": "hassiel_am02@outlook.com",
+    "linkedin": "https://www.linkedin.com/in/hassiel-monjaraz-3195142b3/",
+    "github": ""
+  },
+  "education": {
+    "university": "Universidad (Nombre)",
+    "career": "Ingeniería en Desarrollo de Software y Sistemas Computacionales",
+    "currentSemester": 7,
+    "totalSemesters": 8,
+    "expectedGraduation": "2026-12",
+    "gpa": ""
+  },
+  "objective": {
+    "title": "Servicio Social",
+    "description": "Iniciar mi formación profesional a través del servicio social, aplicando mis conocimientos en desarrollo de software, redes y tecnologías modernas, aportando valor a la organización mientras fortalezco mis habilidades técnicas y profesionales."
+  },
+  "colors": {
+    "primary": "#0066cc",
+    "primaryDark": "#004999",
+    "primaryLight": "#e6f0ff",
+    "secondary": "#00a8e8",
+    "accent": "#ffa500"
+  },
+  "features": [
+    "Diseño moderno y responsivo",
+    "Animaciones suaves",
+    "Múltiples canales de contacto",
+    "Sección de redes y sistemas destacada",
+    "Habilidades técnicas categorizadas",
+    "Timeline de experiencia",
+    "Habilidades blandas visuales",
+    "Optimizado para reclutadores"
+  ],
+  "social": {
+    "linkedin": "https://www.linkedin.com/in/hassiel-monjaraz-3195142b3/",
+    "github": "https://github.com/xXHassielXx",
+    "twitter": "",
+    "portfolio": ""
+  }
+}
