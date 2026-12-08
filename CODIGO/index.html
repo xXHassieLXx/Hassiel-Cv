@@ -3,41 +3,47 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Víctor Hassiel Ávila - CV Web | Ingeniero en Software</title>
-    <meta name="description" content="Curriculum Vitae Web de Víctor Hassiel Ávila Monjaraz - Estudiante de Ingeniería en Software, especializado en desarrollo web y redes.">
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <link rel="stylesheet" href="styles.css">
+    <title>Víctor Hassiel Ávila - Portafolio profesional | Desarrollo de software</title>
+    <meta name="description" content="Portafolio de Víctor Hassiel Ávila Monjaraz, egresado de Ingeniería en Software con experiencia en desarrollo web, automatización y análisis de datos industriales.">
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/logo-hassiel.png?v=azul-1">
+    <link rel="stylesheet" href="styles.css?v=tarjeta-azul-paneles-blancos-1">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
     <!-- NAVBAR -->
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Navegación principal">
         <div class="nav-container">
-            <div class="logo">xXHASSIELXx</div>
-            <ul class="nav-menu">
-                <li><a href="#inicio">Inicio</a></li>
+            <a class="logo" href="#inicio" aria-label="Inicio del portafolio de Víctor Hassiel">
+                <img src="assets/logo-hassiel.png?v=azul-1" width="192" height="192" alt="">
+            </a>
+            <ul class="nav-menu" id="nav-menu">
                 <li><a href="#perfil">Perfil</a></li>
                 <li><a href="#habilidades">Habilidades</a></li>
                 <li><a href="#redes">Redes & Sistemas</a></li>
                 <li><a href="#experiencia">Experiencia</a></li>
-                <li><a href="#contacto">Contacto</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a class="nav-contact" href="#contacto">Contacto</a></li>
             </ul>
-            <div class="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
+            <button class="hamburger" type="button" aria-controls="nav-menu" aria-expanded="false" aria-label="Abrir menú">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </button>
         </div>
     </nav>
 
     <!-- HERO SECTION -->
-    <section id="inicio" class="hero">
+    <section id="inicio" class="hero" aria-labelledby="hero-title">
         <div class="hero-content">
             <div class="hero-text">
-                <h1 class="fade-in">Víctor Hassiel Ávila Monjaraz</h1>
-                <p class="hero-subtitle fade-in-delay-1">Estudiante de Ingeniería en Software</p>
+                <p class="hero-kicker">Portafolio</p>
+                <h1 id="hero-title" class="hero-name">
+                    <span class="hero-name-line">Víctor Hassiel</span>
+                    <span class="hero-name-line">Ávila Monjaraz</span>
+                </h1>
+                <p class="hero-subtitle fade-in-delay-1">Egresado de Ingeniería en Software</p>
                 <p class="hero-description fade-in-delay-2">
-                    Especializado en desarrollo web, redes y sistemas. En búsqueda de <strong>Servicio Social</strong> para aplicar mis conocimientos técnicos y crecer profesionalmente.
+                    Experiencia en desarrollo web, automatización y análisis de datos para procesos industriales.
                 </p>
                 <div class="hero-buttons fade-in-delay-3">
                     <a href="#contacto" class="btn btn-primary">Contáctame</a>
@@ -51,97 +57,157 @@
                 <div class="hero-info fade-in-delay-4">
                     <div class="info-item">
                         <span class="info-label">Ubicación:</span>
-                        <span class="info-value">León, Guanajuato</span>
+                        <span class="info-value">León, Gto., Colonia Alameda de la Presa</span>
                     </div>
                     <div class="info-item">
                         <span class="info-label">Teléfono:</span>
                         <span class="info-value">477 334 3253</span>
                     </div>
                     <div class="info-item">
-                        <span class="info-label">Semestre:</span>
-                        <span class="info-value">7mo (Diciembre 2026)</span>
+                        <span class="info-label">Estatus académico:</span>
+                        <span class="info-value">Título en trámite</span>
                     </div>
                 </div>
             </div>
             <div class="hero-visual">
-                <!-- Tarjetas flotantes alrededor (PRIMERO para que estén detrás) -->
-                <div class="floating-card">
+                <figure class="profile-card">
+                    <div class="profile-card-panel" style="--profile-portrait: url('https://i.pinimg.com/736x/5b/84/c7/5b84c7fbec562c7b02c49ee65c3c0005.jpg')">
+                        <div class="profile-card-heading">
+                            <span class="profile-card-backdrop" aria-hidden="true"></span>
+                            <p class="profile-card-name">Hassiel</p>
+                            <p class="profile-card-connection" lang="en">
+                                <span class="profile-card-spinner" aria-hidden="true"></span>
+                                Connecting
+                            </p>
+                        </div>
+                        <div class="profile-image-wrapper" role="img" aria-label="Foto de perfil de Víctor Hassiel"></div>
+                    </div>
+                    <figcaption class="profile-card-caption" lang="en">Software Engineer</figcaption>
+                </figure>
+
+                <div class="floating-card floating-card-1">
                     <div class="card-content">
-                        <i class="fas fa-code"></i>
+                        <div class="card-symbol" aria-hidden="true"><i class="fas fa-code"></i></div>
                         <h3>Full Stack</h3>
                         <p>Desarrollo</p>
                     </div>
                 </div>
                 <div class="floating-card floating-card-2">
                     <div class="card-content">
-                        <i class="fas fa-network-wired"></i>
+                        <div class="card-symbol" aria-hidden="true"><i class="fas fa-network-wired"></i></div>
                         <h3>Redes &</h3>
                         <p>Sistemas</p>
                     </div>
                 </div>
                 <div class="floating-card floating-card-3">
                     <div class="card-content">
-                        <i class="fas fa-graduation-cap"></i>
-                        <h3>Ingeniero</h3>
-                        <p>En Formación</p>
+                        <div class="card-symbol" aria-hidden="true"><i class="fas fa-graduation-cap"></i></div>
+                        <h3>Egresado</h3>
+                        <p>Título en trámite</p>
                     </div>
                 </div>
-
-                <!-- Foto circular del perfil (ÚLTIMO para que esté adelante) -->
-                <div class="profile-image-wrapper">
-                    <img src="https://i.pinimg.com/736x/5b/84/c7/5b84c7fbec562c7b02c49ee65c3c0005.jpg" class="profile-image">
+                <div class="floating-card floating-card-4">
+                    <div class="card-content">
+                        <div class="card-symbol" aria-hidden="true"><i class="fas fa-pen-ruler"></i></div>
+                        <h3>UX/IA</h3>
+                        <p>Diseño de experiencias</p>
+                    </div>
+                </div>
+                <div class="floating-card floating-card-5">
+                    <div class="card-content">
+                        <div class="card-symbol" aria-hidden="true"><i class="fas fa-vr-cardboard"></i></div>
+                        <h3>AR/VR</h3>
+                        <p>Experiencias inmersivas</p>
+                    </div>
+                </div>
+                <div class="floating-card floating-card-6">
+                    <div class="card-content">
+                        <div class="card-symbol" aria-hidden="true"><i class="fas fa-chart-line"></i></div>
+                        <h3>Analítica</h3>
+                        <p>BI · ML</p>
+                        <p class="card-detail">Reportes y predicción</p>
+                    </div>
                 </div>
             </div>
-        </div>
-        <div class="scroll-indicator">
-            <span>Desplázate para más</span>
-            <i class="fas fa-chevron-down"></i>
         </div>
     </section>
 
     <!-- PERFIL PROFESIONAL -->
-    <section id="perfil" class="perfil">
-        <div class="container">
-            <h2 class="section-title">Perfil Profesional</h2>
-            <div class="perfil-content">
-                <div class="perfil-text">
+    <section id="perfil" class="perfil" aria-labelledby="perfil-titulo">
+        <div class="perfil-intro">
+            <div class="perfil-copy">
+                <h2 id="perfil-titulo" class="perfil-title">Perfil Profesional</h2>
+                <div id="perfil-descripcion" class="perfil-text">
                     <p>
-                        Soy estudiante de <strong>Ingeniería en Desarrollo de Software y Sistemas Computacionales</strong> 
-                        cursando el 7mo semestre (graduación Diciembre 2026). 
-                        Tengo una sólida formación académica y experiencia práctica en desarrollo web, redes y sistemas.
+                        Soy egresado de <strong>Ingeniería en Desarrollo de Software y Sistemas Computacionales</strong> de la Universidad La Salle Bajío. Concluí mis estudios y estoy en espera de mi título profesional.
                     </p>
                     <p>
-                        Mi enfoque es <strong>resolver problemas</strong> de manera efectiva, aplicando buenas prácticas 
-                        de programación y trabajando de forma colaborativa. Soy responsable, comprometido y siempre 
-                        en búsqueda de aprender nuevas tecnologías.
-                    </p>
-                    <p>
-                        Actualmente busco mi <strong>Servicio Social</strong> en una organización de tecnología donde 
-                        pueda aplicar mis conocimientos técnicos, fortalecer mis habilidades profesionales y contribuir 
-                        con valor a la empresa.
+                        Tengo experiencia en desarrollo web, redes y sistemas, y en la creación de herramientas para automatizar registros, analizar datos y documentar procesos industriales.
                     </p>
                 </div>
-                <div class="perfil-highlights">
-                    <div class="highlight-card">
-                        <i class="fas fa-lightbulb"></i>
-                        <h3>Pensamiento Analítico</h3>
-                        <p>Resolución de problemas complejos</p>
-                    </div>
-                    <div class="highlight-card">
-                        <i class="fas fa-users"></i>
-                        <h3>Trabajo en Equipo</h3>
-                        <p>Colaboración efectiva</p>
-                    </div>
-                    <div class="highlight-card">
-                        <i class="fas fa-rocket"></i>
-                        <h3>Aprendizaje Continuo</h3>
-                        <p>Adaptable a nuevas tecnologías</p>
-                    </div>
-                    <div class="highlight-card">
-                        <i class="fas fa-handshake"></i>
-                        <h3>Comunicación</h3>
-                        <p>Expresión clara de ideas</p>
-                    </div>
+            </div>
+            <figure class="perfil-art">
+                <video class="perfil-video" width="1440" height="1080" muted loop playsinline
+                    disablepictureinpicture disableremoteplayback preload="none"
+                    poster="assets/media/laptop-portafolio-poster.webp?v=azul-1"
+                    aria-label="Animación 3D de una laptop con paneles de interfaz flotantes">
+                    <source src="assets/media/laptop-portafolio-bucle.mp4?v=azul-1" type="video/mp4">
+                </video>
+            </figure>
+        </div>
+
+        <div class="soft-skills-carousel" role="region" aria-roledescription="carrusel" aria-labelledby="blandas">
+            <h3 id="blandas" class="soft-skills-title">Habilidades Blandas</h3>
+
+            <div class="soft-skills-window">
+                <div class="soft-skills-track" id="soft-skills-track" role="group" tabindex="0" aria-label="Tarjetas de habilidades blandas">
+                    <article class="soft-skill-card soft-skill-card--blue">
+                        <div class="soft-skill-copy">
+                            <h4>Pensamiento Analítico</h4>
+                            <p>Capacidad para desglosar problemas complejos y encontrar soluciones efectivas</p>
+                        </div>
+                        <div class="skill-icon" aria-hidden="true"><i class="fas fa-brain"></i></div>
+                    </article>
+
+                    <article class="soft-skill-card soft-skill-card--red">
+                        <div class="soft-skill-copy">
+                            <h4>Resolución de Problemas</h4>
+                            <p>Enfoque metodológico para identificar causas raíz y implementar soluciones</p>
+                        </div>
+                        <div class="skill-icon" aria-hidden="true"><i class="fas fa-puzzle-piece"></i></div>
+                    </article>
+
+                    <article class="soft-skill-card soft-skill-card--lime">
+                        <div class="soft-skill-copy">
+                            <h4>Trabajo en Equipo</h4>
+                            <p>Colaboración efectiva, empatía y disposición para aprender de otros</p>
+                        </div>
+                        <div class="skill-icon" aria-hidden="true"><i class="fas fa-handshake"></i></div>
+                    </article>
+
+                    <article class="soft-skill-card soft-skill-card--orange">
+                        <div class="soft-skill-copy">
+                            <h4>Comunicación Efectiva</h4>
+                            <p>Expresión clara de ideas técnicas tanto a nivel técnico como no técnico</p>
+                        </div>
+                        <div class="skill-icon" aria-hidden="true"><i class="fas fa-microphone"></i></div>
+                    </article>
+
+                    <article class="soft-skill-card soft-skill-card--black">
+                        <div class="soft-skill-copy">
+                            <h4>Responsabilidad</h4>
+                            <p>Compromiso con la calidad del trabajo y cumplimiento de plazos establecidos</p>
+                        </div>
+                        <div class="skill-icon" aria-hidden="true"><i class="fas fa-clipboard-check"></i></div>
+                    </article>
+
+                    <article class="soft-skill-card soft-skill-card--yellow">
+                        <div class="soft-skill-copy">
+                            <h4>Adaptabilidad</h4>
+                            <p>Flexibilidad ante cambios y capacidad de aprendizaje continuo de nuevas tecnologías</p>
+                        </div>
+                        <div class="skill-icon" aria-hidden="true"><i class="fas fa-adjust"></i></div>
+                    </article>
                 </div>
             </div>
         </div>
@@ -155,76 +221,83 @@
                 <!-- Lenguajes de Programación -->
                 <div class="skill-category">
                     <div class="category-header">
-                        <i class="fas fa-laptop-code"></i>
+                        <i class="fas fa-laptop-code" aria-hidden="true"></i>
                         <h3>Lenguajes de Programación</h3>
                     </div>
-                    <div class="skill-items">
-                        <div class="skill-tag">JavaScript</div>
-                        <div class="skill-tag">TypeScript</div>
-                        <div class="skill-tag">Python</div>
-                        <div class="skill-tag">Java</div>
-                        <div class="skill-tag">C#</div>
-                        <div class="skill-tag">HTML</div>
-                        <div class="skill-tag">CSS</div>
-                        <div class="skill-tag">SCSS</div>
-                        <div class="skill-tag">SQL</div>
-                        <div class="skill-tag">Shell</div>
-                        <div class="skill-tag">Bash</div>
-                        <div class="skill-tag">PowerShell</div>
-                    </div>
+                    <ul class="skill-items" role="list">
+                        <li class="skill-tag"><i class="skill-tag-icon devicon-javascript-plain" aria-hidden="true"></i><span>JavaScript</span></li>
+                        <li class="skill-tag"><i class="skill-tag-icon devicon-typescript-plain" aria-hidden="true"></i><span>TypeScript</span></li>
+                        <li class="skill-tag"><i class="skill-tag-icon devicon-python-plain" aria-hidden="true"></i><span>Python</span></li>
+                        <li class="skill-tag"><i class="skill-tag-icon devicon-visualbasic-plain" aria-hidden="true"></i><span>VBA</span></li>
+                        <li class="skill-tag"><i class="skill-tag-icon devicon-java-plain" aria-hidden="true"></i><span>Java</span></li>
+                        <li class="skill-tag"><i class="skill-tag-icon devicon-csharp-plain" aria-hidden="true"></i><span>C#</span></li>
+                        <li class="skill-tag"><i class="skill-tag-icon devicon-html5-plain" aria-hidden="true"></i><span>HTML</span></li>
+                        <li class="skill-tag"><i class="skill-tag-icon devicon-css3-plain" aria-hidden="true"></i><span>CSS</span></li>
+                        <li class="skill-tag"><i class="skill-tag-icon devicon-sass-original" aria-hidden="true"></i><span>SCSS</span></li>
+                        <li class="skill-tag"><i class="skill-tag-icon fas fa-database" aria-hidden="true"></i><span>SQL</span></li>
+                        <li class="skill-tag"><i class="skill-tag-icon fas fa-terminal" aria-hidden="true"></i><span>Shell</span></li>
+                        <li class="skill-tag"><i class="skill-tag-icon devicon-bash-plain" aria-hidden="true"></i><span>Bash</span></li>
+                        <li class="skill-tag"><i class="skill-tag-icon devicon-powershell-plain" aria-hidden="true"></i><span>PowerShell</span></li>
+                    </ul>
                 </div>
 
                 <!-- Frameworks y Tecnologías -->
                 <div class="skill-category">
                     <div class="category-header">
-                        <i class="fas fa-cog"></i>
+                        <i class="fas fa-cog" aria-hidden="true"></i>
                         <h3>Frameworks y Tecnologías</h3>
                     </div>
-                    <div class="skill-items">
-                        <div class="skill-tag">Angular</div>
-                        <div class="skill-tag">Node.js</div>
-                        <div class="skill-tag">.NET</div>
-                        <div class="skill-tag">ASP.NET</div>
-                        <div class="skill-tag">Docker</div>
-                        <div class="skill-tag">Git / GitHub</div>
-                        <div class="skill-tag">Mapbox</div>
-                        <div class="skill-tag">Microsoft Fabric</div>
-                        <div class="skill-tag">Power BI</div>
-                    </div>
+                    <ul class="skill-items" role="list">
+                        <li class="skill-tag"><i class="skill-tag-icon devicon-angular-plain" aria-hidden="true"></i><span>Angular</span></li>
+                        <li class="skill-tag"><i class="skill-tag-icon devicon-nodejs-plain" aria-hidden="true"></i><span>Node.js</span></li>
+                        <li class="skill-tag"><i class="skill-tag-icon devicon-dotnetcore-plain" aria-hidden="true"></i><span>.NET</span></li>
+                        <li class="skill-tag"><i class="skill-tag-icon devicon-docker-plain" aria-hidden="true"></i><span>Docker</span></li>
+                        <li class="skill-tag"><i class="skill-tag-icon devicon-github-original" aria-hidden="true"></i><span>Git / GitHub</span></li>
+                        <li class="skill-tag"><i class="skill-tag-icon devicon-mapbox-original" aria-hidden="true"></i><span>Mapbox</span></li>
+                        <li class="skill-tag"><i class="skill-tag-icon fas fa-chart-column" aria-hidden="true"></i><span>Power BI</span></li>
+                        <li class="skill-tag"><i class="skill-tag-icon devicon-pandas-plain" aria-hidden="true"></i><span>pandas</span></li>
+                        <li class="skill-tag"><i class="skill-tag-icon fas fa-gears" aria-hidden="true"></i><span>ETL</span></li>
+                        <li class="skill-tag"><i class="skill-tag-icon fas fa-filter" aria-hidden="true"></i><span>Minería de datos</span></li>
+                        <li class="skill-tag"><i class="skill-tag-icon fas fa-brain" aria-hidden="true"></i><span>Machine learning</span></li>
+                    </ul>
                 </div>
 
                 <!-- Bases de Datos -->
                 <div class="skill-category">
                     <div class="category-header">
-                        <i class="fas fa-database"></i>
+                        <i class="fas fa-database" aria-hidden="true"></i>
                         <h3>Bases de Datos</h3>
                     </div>
-                    <div class="skill-items">
-                        <div class="skill-tag">MySQL</div>
-                        <div class="skill-tag">SQL Server</div>
-                        <div class="skill-tag">SQLite</div>
-                        <div class="skill-tag">Azure SQL Database</div>
-                        <div class="skill-tag">MongoDB</div>
-                    </div>
+                    <ul class="skill-items" role="list">
+                        <li class="skill-tag"><i class="skill-tag-icon devicon-mysql-original" aria-hidden="true"></i><span>MySQL</span></li>
+                        <li class="skill-tag"><i class="skill-tag-icon devicon-postgresql-plain" aria-hidden="true"></i><span>PostgreSQL</span></li>
+                        <li class="skill-tag"><i class="skill-tag-icon devicon-microsoftsqlserver-plain" aria-hidden="true"></i><span>SQL Server</span></li>
+                        <li class="skill-tag"><i class="skill-tag-icon devicon-sqlite-plain" aria-hidden="true"></i><span>SQLite</span></li>
+                        <li class="skill-tag"><i class="skill-tag-icon devicon-azuresqldatabase-plain" aria-hidden="true"></i><span>Azure SQL Database</span></li>
+                        <li class="skill-tag"><i class="skill-tag-icon devicon-mongodb-plain" aria-hidden="true"></i><span>MongoDB</span></li>
+                    </ul>
                 </div>
 
                 <!-- Herramientas y Otros -->
                 <div class="skill-category">
                     <div class="category-header">
-                        <i class="fas fa-tools"></i>
+                        <i class="fas fa-tools" aria-hidden="true"></i>
                         <h3>Herramientas y Otros</h3>
                     </div>
-                    <div class="skill-items">
-                        <div class="skill-tag">Visual Studio Code</div>
-                        <div class="skill-tag">Visual Studio</div>
-                        <div class="skill-tag">Rider</div>
-                        <div class="skill-tag">Git Bash</div>
-                        <div class="skill-tag">Postman</div>
-                        <div class="skill-tag">Figma</div>
-                        <div class="skill-tag">Shopify (Liquid)</div>
-                        <div class="skill-tag">Responsive Design</div>
-                        <div class="skill-tag">Metodología Ágil</div>
-                    </div>
+                    <ul class="skill-items" role="list">
+                        <li class="skill-tag"><i class="skill-tag-icon devicon-vscode-plain" aria-hidden="true"></i><span>Visual Studio Code</span></li>
+                        <li class="skill-tag"><i class="skill-tag-icon devicon-visualstudio-plain" aria-hidden="true"></i><span>Visual Studio</span></li>
+                        <li class="skill-tag"><i class="skill-tag-icon devicon-rider-plain" aria-hidden="true"></i><span>Rider</span></li>
+                        <li class="skill-tag"><i class="skill-tag-icon devicon-git-plain" aria-hidden="true"></i><span>Git Bash</span></li>
+                        <li class="skill-tag"><i class="skill-tag-icon devicon-postman-plain" aria-hidden="true"></i><span>Postman</span></li>
+                        <li class="skill-tag"><i class="skill-tag-icon devicon-figma-plain" aria-hidden="true"></i><span>Figma</span></li>
+                        <li class="skill-tag"><i class="skill-tag-icon fas fa-file-excel" aria-hidden="true"></i><span>Excel</span></li>
+                        <li class="skill-tag"><i class="skill-tag-icon devicon-blender-original" aria-hidden="true"></i><span>Blender</span></li>
+                        <li class="skill-tag"><i class="skill-tag-icon devicon-unity-plain" aria-hidden="true"></i><span>Unity</span></li>
+                        <li class="skill-tag"><i class="skill-tag-icon fab fa-shopify" aria-hidden="true"></i><span>Shopify (Liquid)</span></li>
+                        <li class="skill-tag"><i class="skill-tag-icon fas fa-pen-ruler" aria-hidden="true"></i><span>UX/UI</span></li>
+                        <li class="skill-tag"><i class="skill-tag-icon fas fa-arrows-rotate" aria-hidden="true"></i><span>Metodología Ágil</span></li>
+                    </ul>
                 </div>
             </div>
         </div>
@@ -306,9 +379,22 @@
     <!-- EXPERIENCIA LABORAL -->
     <section id="experiencia" class="experiencia">
         <div class="container">
-            <h2 class="section-title">Experiencia Laboral</h2>
+            <h2 class="section-title">Experiencia Profesional</h2>
             
             <div class="experiencia-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>PASUBIO</h3>
+                        <p class="role-highlight">Servicio social profesional · Desarrollo de herramientas para producción</p>
+                        <p>Desarrollé varios proyectos en una empresa especializada en cuero premium para interiores automotrices. Estos fueron tres de los más destacados.</p>
+                        <ul class="experience-list">
+                            <li><strong>Igualación de color.</strong> Desarrollé una herramienta en Excel, VBA y Python para analizar lecturas de Datacolor, el historial de lotes y los ajustes de pigmentos.</li>
+                            <li><strong>Generador de hojas de proceso.</strong> Estandaricé la documentación por artículo, color y código para registrar las fases, operaciones y parámetros de cada lote.</li>
+                            <li><strong>Comparador de tiempos de proceso.</strong> Desarrollé un tablero para comparar los tiempos por operación y lote entre tres plantas, incluyendo preparación, producción y reposo.</li>
+                        </ul>
+                    </div>
+                </div>
                 <div class="timeline-item">
                     <div class="timeline-marker"></div>
                     <div class="timeline-content">
@@ -331,21 +417,55 @@
     <!-- PROYECTOS -->
     <section id="proyectos" class="proyectos">
         <div class="container">
-            <h2 class="section-title">Ultimos Proyectos</h2>
+            <h2 class="section-title">Proyectos destacados</h2>
             <div class="proyectos-grid">
                 <div class="proyecto-card">
                     <div class="proyecto-header">
-                        <h3>Store App</h3>
-                        <p class="proyecto-tech">Angular • Node.js • SQL Server</p>
+                        <h3>Realidad aumentada y virtual</h3>
+                        <p class="proyecto-tech">MACROSS · Blender · Unity</p>
                     </div>
                     <p class="proyecto-description">
-                        Aplicación web académica con autenticación, CRUD y conexión a base de datos.
+                        Participé en proyectos académicos de realidad virtual. Para la propuesta de realidad aumentada de MACROSS, preparé modelos y animaciones 3D en formato FBX para Unity.
                     </p>
                     <div class="proyecto-features">
-                        <span class="feature-tag">Full Stack</span>
-                        <span class="feature-tag">Autenticación</span>
-                        <span class="feature-tag">Base de Datos</span>
+                        <span class="feature-tag">Realidad aumentada</span>
+                        <span class="feature-tag">Realidad virtual</span>
+                        <span class="feature-tag">Animación 3D</span>
                     </div>
+                </div>
+
+                <div class="proyecto-card">
+                    <div class="proyecto-header">
+                        <h3>Reingeniería de procesos · IMF Plastic</h3>
+                        <p class="proyecto-tech">Odoo · Power BI</p>
+                    </div>
+                    <p class="proyecto-description">
+                        Colaboré en la propuesta de un piloto para conectar pedidos, inventario y producción, con indicadores para dar seguimiento a las entregas.
+                    </p>
+                    <div class="proyecto-features">
+                        <span class="feature-tag">Reingeniería</span>
+                        <span class="feature-tag">ERP</span>
+                        <span class="feature-tag">Indicadores</span>
+                    </div>
+                </div>
+
+                <div class="proyecto-card">
+                    <div class="proyecto-header">
+                        <h3>Trade | Plataforma web de servicios para el hogar</h3>
+                        <p class="proyecto-tech">React · TypeScript · Vinext · MongoDB Atlas · Tesseract.js · Cloudflare Workers</p>
+                    </div>
+                    <p class="proyecto-description">
+                        Plataforma que conecta clientes con profesionales de oficios. Los clientes pueden publicar solicitudes, comparar cotizaciones, dar seguimiento al trabajo mediante fotografías y dejar reseñas.
+                    </p>
+                    <details class="proyecto-details">
+                        <summary>Ver funciones y aportaciones</summary>
+                        <p>Incluye paneles para proveedores y administradores, con gestión de oportunidades, revisión de registros y moderación.</p>
+                        <ul>
+                            <li>Diseñé e implementé interfaces adaptables para los tres roles, con formularios, estados y controles de acceso.</li>
+                            <li>Integré lectura OCR local de credenciales para asistir el registro de proveedores, con revisión de datos antes del envío.</li>
+                            <li>Trabajé con pruebas automatizadas.</li>
+                        </ul>
+                    </details>
                 </div>
 
                 <div class="proyecto-card">
@@ -360,21 +480,6 @@
                         <span class="feature-tag">SQL Avanzado</span>
                         <span class="feature-tag">Data Warehouse</span>
                         <span class="feature-tag">Reportes</span>
-                    </div>
-                </div>
-
-                <div class="proyecto-card">
-                    <div class="proyecto-header">
-                        <h3>Dashboard Analítico</h3>
-                        <p class="proyecto-tech">Microsoft Fabric • Power BI</p>
-                    </div>
-                    <p class="proyecto-description">
-                        Visualización de métricas y reportes académicos.
-                    </p>
-                    <div class="proyecto-features">
-                        <span class="feature-tag">Visualización</span>
-                        <span class="feature-tag">Business Intelligence</span>
-                        <span class="feature-tag">Análisis</span>
                     </div>
                 </div>
 
@@ -411,68 +516,11 @@
         </div>
     </section>
 
-    <!-- HABILIDADES BLANDAS -->
-    <section id="blandas" class="habilidades-blandas">
-        <div class="container">
-            <h2 class="section-title">Habilidades Blandas</h2>
-            
-            <div class="soft-skills-grid">
-                <div class="soft-skill-card">
-                    <div class="skill-icon">
-                        <i class="fas fa-brain"></i>
-                    </div>
-                    <h3>Pensamiento Analítico</h3>
-                    <p>Capacidad para desglosar problemas complejos y encontrar soluciones efectivas</p>
-                </div>
-
-                <div class="soft-skill-card">
-                    <div class="skill-icon">
-                        <i class="fas fa-microphone"></i>
-                    </div>
-                    <h3>Comunicación Efectiva</h3>
-                    <p>Expresión clara de ideas técnicas tanto a nivel técnico como no técnico</p>
-                </div>
-
-                <div class="soft-skill-card">
-                    <div class="skill-icon">
-                        <i class="fas fa-handshake"></i>
-                    </div>
-                    <h3>Trabajo en Equipo</h3>
-                    <p>Colaboración efectiva, empatía y disposición para aprender de otros</p>
-                </div>
-
-                <div class="soft-skill-card">
-                    <div class="skill-icon">
-                        <i class="fas fa-puzzle-piece"></i>
-                    </div>
-                    <h3>Resolución de Problemas</h3>
-                    <p>Enfoque metodológico para identificar causas raíz y implementar soluciones</p>
-                </div>
-
-                <div class="soft-skill-card">
-                    <div class="skill-icon">
-                        <i class="fas fa-adjust"></i>
-                    </div>
-                    <h3>Adaptabilidad</h3>
-                    <p>Flexibilidad ante cambios y capacidad de aprendizaje continuo de nuevas tecnologías</p>
-                </div>
-
-                <div class="soft-skill-card">
-                    <div class="skill-icon">
-                        <i class="fas fa-handshake"></i>
-                    </div>
-                    <h3>Responsabilidad</h3>
-                    <p>Compromiso con la calidad del trabajo y cumplimiento de plazos establecidos</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
     <!-- LLAMADO A LA ACCIÓN -->
     <section id="contacto" class="cta-section">
         <div class="container">
             <h2>¿Listo para colaborar?</h2>
-            <p>Estoy disponible para oportunidades de Servicio Social en empresas de tecnología</p>
+            <p>Contáctame para conversar sobre proyectos y oportunidades profesionales.</p>
             
             <div class="cta-buttons">
                 <a href="tel:4773343253" class="btn btn-primary btn-large">
@@ -492,7 +540,7 @@
             <div class="contact-info">
                 <div class="contact-item">
                     <i class="fas fa-map-marker-alt"></i>
-                    <span>León, Guanajuato 37109</span>
+                    <span>León, Gto., Colonia Alameda de la Presa</span>
                 </div>
                 <div class="contact-item">
                     <i class="fas fa-phone"></i>
@@ -510,10 +558,9 @@
     <footer class="footer">
         <div class="container">
             <p>&copy; 2025 Víctor Hassiel Ávila Monjaraz. Todos los derechos reservados.</p>
-            <p>Disponible para Servicio Social en empresas de tecnología</p>
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=blandas-cursiva-1"></script>
 </body>
 </html>
