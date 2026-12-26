@@ -372,7 +372,20 @@ section[id] {
     padding: clamp(0.65rem, 1.4vw, 1.1rem) 0.5rem 0.65rem;
 }
 
-.profile-image-wrapper,
+.profile-image-wrapper {
+    position: relative;
+    aspect-ratio: 1 / 1.13;
+}
+
+.profile-portrait {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 42%;
+}
+
 .profile-card-backdrop::before {
     aspect-ratio: 1 / 1.13;
     background: var(--profile-portrait) center 42% / cover no-repeat;
