@@ -479,6 +479,7 @@ section[id] {
     --card-tilt: -9deg;
     --card-surface: var(--brand-orange);
     --card-backing: var(--brand-orange);
+    color: var(--brand-white);
     animation-delay: 0.5s;
     animation-duration: 3.5s;
 }
@@ -496,6 +497,7 @@ section[id] {
     --card-tilt: -9deg;
     --card-surface: var(--card-red);
     --card-backing: var(--brand-red);
+    color: var(--brand-white);
     animation-delay: 0.3s;
     animation-duration: 3.7s;
 }
