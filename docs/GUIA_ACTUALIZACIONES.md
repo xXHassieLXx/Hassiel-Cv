@@ -261,7 +261,7 @@ Este documento te ayudará a mantener tu CV Web actualizado y personalizado.
 ## 🎨 Cómo Cambiar Colores
 
 ### Opción 1: Cambiar variables CSS
-En `styles.css`:
+En `css/styles.css`:
 ```css
 :root {
     --primary-color: #0066cc;           /* Cambiar este color */
@@ -358,12 +358,12 @@ Pide a profesores o compañeros que te recomienden
 - Ejemplo: `<a href="#perfil">` debe tener `<section id="perfil">`
 
 ### Estilos se ven raros
-- Verifica que styles.css esté linkeado correctamente
+- Verifica que css/styles.css esté linkeado correctamente
 - Asegúrate de no tener conflictos de CSS
 - Abre DevTools y busca errores (pestaña Console)
 
 ### Animaciones no funcionan
-- Verifica que script.js esté linkeado
+- Verifica que js/script.js esté linkeado
 - Comprueba que JavaScript está habilitado
 - Revisa la consola para errores
 

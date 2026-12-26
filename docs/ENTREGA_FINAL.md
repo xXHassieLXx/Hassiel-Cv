@@ -12,8 +12,8 @@ Se ha creado un **Curriculum Vitae Web profesional, moderno y altamente visual**
 ```
 📁 CurriculumWeb/
 ├── 🌐 index.html                  [19.4 KB] - Sitio principal
-├── 🎨 styles.css                  [21.4 KB] - Estilos y animaciones
-├── ⚙️  script.js                   [9.4 KB]  - Funcionalidad
+├── 🎨 css/styles.css                  [21.4 KB] - Estilos y animaciones
+├── ⚙️  js/script.js                   [9.4 KB]  - Funcionalidad
 ├── 📖 README.md                   [9.9 KB]  - Documentación
 ├── 🚀 INICIO_RAPIDO.md            [4.7 KB]  - Guía rápida
 ├── ✏️  GUIA_ACTUALIZACIONES.md    [11.0 KB] - Personalización

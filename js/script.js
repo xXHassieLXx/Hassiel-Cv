@@ -306,7 +306,7 @@ if (softSkillsCarousel) {
 // ANIMACIÓN DE SCROLL REVEAL
 // ===================================
 const revealElements = () => {
-    const elements = document.querySelectorAll('.skill-category, .redes-card, .timeline-item');
+    const elements = document.querySelectorAll('.skill-category, .redes-card, .experiencia-item');
     
     const observer = new IntersectionObserver((entries) => {
         entries.forEach((entry) => {
@@ -457,7 +457,7 @@ document.addEventListener('DOMContentLoaded', () => {
     
     // Agregar clase active a elementos visibles en el viewport
     const revealOnScroll = () => {
-        const reveals = document.querySelectorAll('.skill-category, .redes-card, .timeline-item');
+        const reveals = document.querySelectorAll('.skill-category, .redes-card, .experiencia-item');
         
         reveals.forEach(element => {
             const windowHeight = window.innerHeight;

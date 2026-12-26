@@ -31,8 +31,8 @@ ESTADO: ✅ 100% COMPLETO
 
 💻 CÓDIGO (5 archivos)
 ├── index.html                - Estructura HTML (19.4 KB)
-├── styles.css                - Estilos y animaciones (21.4 KB)
-├── script.js                 - Funcionalidad JavaScript (9.4 KB)
+├── css/styles.css                - Estilos y animaciones (21.4 KB)
+├── js/script.js                 - Funcionalidad JavaScript (9.4 KB)
 ├── SNIPPETS_CODIGO.html      - Código reutilizable (13.7 KB)
 └── config.json               - Configuración (1.9 KB)
 

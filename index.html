@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Víctor Hassiel Ávila - Portafolio profesional | Desarrollo de software</title>
     <meta name="description" content="Portafolio de Víctor Hassiel Ávila Monjaraz, egresado de Ingeniería en Software con experiencia en desarrollo web, automatización y análisis de datos industriales.">
-    <link rel="icon" type="image/png" sizes="192x192" href="assets/logo-hassiel.png?v=azul-1">
-    <link rel="stylesheet" href="styles.css?v=tarjeta-azul-paneles-blancos-1">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="stylesheet" href="css/styles.css?v=tarjeta-azul-paneles-blancos-1">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
@@ -304,113 +304,134 @@
     </section>
 
     <!-- REDES Y SISTEMAS (Sección Destacada) -->
-    <section id="redes" class="redes-sistemas">
+    <section id="redes" class="redes-sistemas" aria-labelledby="redes-titulo">
         <div class="container">
-            <h2 class="section-title">Redes y Sistemas</h2>
+            <h2 id="redes-titulo" class="perfil-title redes-title">Redes y Sistemas</h2>
             <p class="section-description">Experiencia práctica en diseño, implementación y administración de redes empresariales</p>
             
             <div class="redes-grid">
                 <!-- Columna 1: Conceptos -->
-                <div class="redes-card">
-                    <div class="card-icon">
-                        <i class="fas fa-globe-americas"></i>
-                    </div>
+                <article class="redes-card redes-card--azul">
+                    <i class="card-icon fas fa-globe-americas" aria-hidden="true"></i>
                     <h3>Redes LAN y WAN</h3>
-                    <ul class="redes-list">
+                    <ul class="redes-list" role="list">
                         <li>Diseño de topologías de red</li>
                         <li>Redes de área local (LAN)</li>
                         <li>Redes de área extendida (WAN)</li>
                         <li>Múltiples sedes y conexiones</li>
                     </ul>
-                </div>
+                </article>
 
                 <!-- Columna 2: Infraestructura -->
-                <div class="redes-card">
-                    <div class="card-icon">
-                        <i class="fas fa-server"></i>
-                    </div>
+                <article class="redes-card redes-card--verde">
+                    <i class="card-icon fas fa-server" aria-hidden="true"></i>
                     <h3>Infraestructura de Red</h3>
-                    <ul class="redes-list">
+                    <ul class="redes-list" role="list">
                         <li>Configuración de Routers</li>
                         <li>Administración de Switches</li>
                         <li>Gestión de Servidores</li>
                         <li>Implementación de sistemas de telefonía</li>
                     </ul>
-                </div>
+                </article>
 
                 <!-- Columna 3: Cables y Conexiones -->
-                <div class="redes-card">
-                    <div class="card-icon">
-                        <i class="fas fa-ethernet"></i>
-                    </div>
+                <article class="redes-card redes-card--rojo">
+                    <i class="card-icon fas fa-ethernet" aria-hidden="true"></i>
                     <h3>Cableado Estructurado</h3>
-                    <ul class="redes-list">
+                    <ul class="redes-list" role="list">
                         <li>Ponchado de cables directos</li>
                         <li>Ponchado de cables cruzados</li>
                         <li>Estándares de cableado</li>
                         <li>Pruebas y diagnóstico de conexiones</li>
                     </ul>
-                </div>
+                </article>
 
                 <!-- Columna 4: Administración -->
-                <div class="redes-card">
-                    <div class="card-icon">
-                        <i class="fas fa-shield-alt"></i>
-                    </div>
+                <article class="redes-card redes-card--amarillo">
+                    <i class="card-icon fas fa-shield-alt" aria-hidden="true"></i>
                     <h3>Administración y Seguridad</h3>
-                    <ul class="redes-list">
+                    <ul class="redes-list" role="list">
                         <li>Configuración de Fortinet</li>
                         <li>Diagnóstico con ping, traceroute</li>
                         <li>Herramientas de análisis de red</li>
                         <li>Docker en sistemas</li>
                     </ul>
-                </div>
-            </div>
-
-            <div class="redes-highlight">
-                <div class="highlight-badge">
-                    <i class="fas fa-star"></i>
-                    <p><strong>Diferenciador:</strong> Experiencia práctica en simulación de topologías de red complejas con múltiples sedes</p>
-                </div>
+                </article>
             </div>
         </div>
     </section>
 
     <!-- EXPERIENCIA LABORAL -->
-    <section id="experiencia" class="experiencia">
+    <section id="experiencia" class="experiencia" aria-labelledby="experiencia-titulo">
         <div class="container">
-            <h2 class="section-title">Experiencia Profesional</h2>
-            
-            <div class="experiencia-timeline">
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <h3>PASUBIO</h3>
-                        <p class="role-highlight">Servicio social profesional · Desarrollo de herramientas para producción</p>
+            <h2 id="experiencia-titulo" class="section-title experiencia-title">Experiencia Profesional</h2>
+
+            <article class="experiencia-item experiencia-bloque" aria-labelledby="servicio-social-titulo">
+                <div class="experiencia-portada">
+                    <p class="experiencia-empresa">Pasubio</p>
+                    <h3 id="servicio-social-titulo">Servicio social <span>profesional</span></h3>
+                    <div class="experiencia-resumen">
+                        <p class="experiencia-enfoque">Desarrollo de herramientas para producción</p>
                         <p>Desarrollé varios proyectos en una empresa especializada en cuero premium para interiores automotrices. Estos fueron tres de los más destacados.</p>
-                        <ul class="experience-list">
-                            <li><strong>Igualación de color.</strong> Desarrollé una herramienta en Excel, VBA y Python para analizar lecturas de Datacolor, el historial de lotes y los ajustes de pigmentos.</li>
-                            <li><strong>Generador de hojas de proceso.</strong> Estandaricé la documentación por artículo, color y código para registrar las fases, operaciones y parámetros de cada lote.</li>
-                            <li><strong>Comparador de tiempos de proceso.</strong> Desarrollé un tablero para comparar los tiempos por operación y lote entre tres plantas, incluyendo preparación, producción y reposo.</li>
-                        </ul>
                     </div>
                 </div>
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <h3>Desarrollador Web</h3>
-                        <p class="role-highlight">Shopify / Liquid / Figma</p>
-                        <ul class="experience-list">
-                            <li>Desarrollo y adaptación de páginas web según necesidades del cliente</li>
-                            <li>Personalización avanzada mediante código Liquid</li>
-                            <li>Diseño y prototipado en Figma</li>
-                            <li>Implementación de diseños responsive</li>
-                            <li>Colaboración con clientes y equipo técnico</li>
-                            <li>Gestión de proyectos pequeños y medianos</li>
-                        </ul>
-                    </div>
+                <ul class="experiencia-proyectos" role="list" aria-label="Proyectos destacados en Pasubio">
+                    <li>
+                        <i class="fas fa-palette" aria-hidden="true"></i>
+                        <div>
+                            <h4>Igualación de color</h4>
+                            <p>Desarrollé una herramienta en Excel, VBA y Python para analizar lecturas de Datacolor, el historial de lotes y los ajustes de pigmentos.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fas fa-file-lines" aria-hidden="true"></i>
+                        <div>
+                            <h4>Generador de hojas de proceso</h4>
+                            <p>Estandaricé la documentación por artículo, color y código para registrar las fases, operaciones y parámetros de cada lote.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fas fa-stopwatch" aria-hidden="true"></i>
+                        <div>
+                            <h4>Comparador de tiempos de proceso</h4>
+                            <p>Desarrollé un tablero para comparar los tiempos por operación y lote entre tres plantas, incluyendo preparación, producción y reposo.</p>
+                        </div>
+                    </li>
+                </ul>
+            </article>
+
+            <article class="experiencia-item experiencia-bloque experiencia-bloque--invertido" aria-labelledby="experiencia-web-titulo">
+                <div class="experiencia-portada">
+                    <h3 id="experiencia-web-titulo">Desarrollador <span>Web</span></h3>
+                    <p class="experiencia-enfoque">Shopify / Liquid / Figma</p>
                 </div>
-            </div>
+                <ul class="experiencia-proyectos experiencia-actividades" role="list" aria-label="Actividades de desarrollo web">
+                    <li>
+                        <i class="fas fa-laptop-code" aria-hidden="true"></i>
+                        <p>Desarrollo y adaptación de páginas web según necesidades del cliente</p>
+                    </li>
+                    <li>
+                        <i class="fas fa-code" aria-hidden="true"></i>
+                        <p>Personalización avanzada mediante código Liquid</p>
+                    </li>
+                    <li>
+                        <i class="fas fa-pen-ruler" aria-hidden="true"></i>
+                        <p>Diseño y prototipado en Figma</p>
+                    </li>
+                    <li>
+                        <i class="fas fa-mobile-screen-button" aria-hidden="true"></i>
+                        <p>Implementación de diseños responsive</p>
+                    </li>
+                    <li>
+                        <i class="fas fa-people-group" aria-hidden="true"></i>
+                        <p>Colaboración con clientes y equipo técnico</p>
+                    </li>
+                    <li>
+                        <i class="fas fa-list-check" aria-hidden="true"></i>
+                        <p>Gestión de proyectos pequeños y medianos</p>
+                    </li>
+                </ul>
+            </article>
         </div>
     </section>
 
@@ -419,99 +440,110 @@
         <div class="container">
             <h2 class="section-title">Proyectos destacados</h2>
             <div class="proyectos-grid">
-                <div class="proyecto-card">
-                    <div class="proyecto-header">
+                <details class="proyecto-card" name="proyectos-destacados">
+                    <summary class="proyecto-carpeta">
                         <h3>Realidad aumentada y virtual</h3>
+                    </summary>
+                    <div class="proyecto-contenido">
                         <p class="proyecto-tech">MACROSS · Blender · Unity</p>
+                        <p class="proyecto-description">
+                            Participé en proyectos académicos de realidad virtual. Para la propuesta de realidad aumentada de MACROSS, preparé modelos y animaciones 3D en formato FBX para Unity.
+                        </p>
+                        <div class="proyecto-features">
+                            <span class="feature-tag">Realidad aumentada</span>
+                            <span class="feature-tag">Realidad virtual</span>
+                            <span class="feature-tag">Animación 3D</span>
+                        </div>
                     </div>
-                    <p class="proyecto-description">
-                        Participé en proyectos académicos de realidad virtual. Para la propuesta de realidad aumentada de MACROSS, preparé modelos y animaciones 3D en formato FBX para Unity.
-                    </p>
-                    <div class="proyecto-features">
-                        <span class="feature-tag">Realidad aumentada</span>
-                        <span class="feature-tag">Realidad virtual</span>
-                        <span class="feature-tag">Animación 3D</span>
-                    </div>
-                </div>
+                </details>
 
-                <div class="proyecto-card">
-                    <div class="proyecto-header">
+                <details class="proyecto-card proyecto-card--verde" name="proyectos-destacados">
+                    <summary class="proyecto-carpeta">
                         <h3>Reingeniería de procesos · IMF Plastic</h3>
+                    </summary>
+                    <div class="proyecto-contenido">
                         <p class="proyecto-tech">Odoo · Power BI</p>
+                        <p class="proyecto-description">
+                            Colaboré en la propuesta de un piloto para conectar pedidos, inventario y producción, con indicadores para dar seguimiento a las entregas.
+                        </p>
+                        <div class="proyecto-features">
+                            <span class="feature-tag">Reingeniería</span>
+                            <span class="feature-tag">ERP</span>
+                            <span class="feature-tag">Indicadores</span>
+                        </div>
                     </div>
-                    <p class="proyecto-description">
-                        Colaboré en la propuesta de un piloto para conectar pedidos, inventario y producción, con indicadores para dar seguimiento a las entregas.
-                    </p>
-                    <div class="proyecto-features">
-                        <span class="feature-tag">Reingeniería</span>
-                        <span class="feature-tag">ERP</span>
-                        <span class="feature-tag">Indicadores</span>
-                    </div>
-                </div>
+                </details>
 
-                <div class="proyecto-card">
-                    <div class="proyecto-header">
-                        <h3>Trade | Plataforma web de servicios para el hogar</h3>
+                <details class="proyecto-card proyecto-card--naranja" name="proyectos-destacados">
+                    <summary class="proyecto-carpeta">
+                        <h3>Trade | Plataforma web de oficios</h3>
+                    </summary>
+                    <div class="proyecto-contenido">
                         <p class="proyecto-tech">React · TypeScript · Vinext · MongoDB Atlas · Tesseract.js · Cloudflare Workers</p>
+                        <p class="proyecto-description">
+                            Conecta a clientes con profesionales de distintos oficios para solicitar trabajos, comparar cotizaciones, seguir el avance con fotos y dejar reseñas. Los paneles de proveedores y administradores permiten gestionar oportunidades, revisar registros (logs) y moderar.
+                        </p>
+                        <p class="proyecto-description">
+                            Diseñé interfaces para clientes, proveedores y administradores, integré OCR local para el registro de proveedores y trabajé con pruebas automatizadas.
+                        </p>
+                        <div class="proyecto-features">
+                            <span class="feature-tag">Cotizaciones</span>
+                            <span class="feature-tag">Seguimiento con fotos</span>
+                            <span class="feature-tag">OCR local</span>
+                        </div>
                     </div>
-                    <p class="proyecto-description">
-                        Plataforma que conecta clientes con profesionales de oficios. Los clientes pueden publicar solicitudes, comparar cotizaciones, dar seguimiento al trabajo mediante fotografías y dejar reseñas.
-                    </p>
-                    <details class="proyecto-details">
-                        <summary>Ver funciones y aportaciones</summary>
-                        <p>Incluye paneles para proveedores y administradores, con gestión de oportunidades, revisión de registros y moderación.</p>
-                        <ul>
-                            <li>Diseñé e implementé interfaces adaptables para los tres roles, con formularios, estados y controles de acceso.</li>
-                            <li>Integré lectura OCR local de credenciales para asistir el registro de proveedores, con revisión de datos antes del envío.</li>
-                            <li>Trabajé con pruebas automatizadas.</li>
-                        </ul>
-                    </details>
-                </div>
+                </details>
 
-                <div class="proyecto-card">
-                    <div class="proyecto-header">
+                <details class="proyecto-card proyecto-card--amarillo" name="proyectos-destacados">
+                    <summary class="proyecto-carpeta">
                         <h3>Sistema de Rastreo de Envíos</h3>
+                    </summary>
+                    <div class="proyecto-contenido">
                         <p class="proyecto-tech">SQL Server • Modelado Dimensional</p>
+                        <p class="proyecto-description">
+                            Modelo dimensional y consultas SQL para seguimiento de paquetes.
+                        </p>
+                        <div class="proyecto-features">
+                            <span class="feature-tag">SQL Avanzado</span>
+                            <span class="feature-tag">Data Warehouse</span>
+                            <span class="feature-tag">Reportes</span>
+                        </div>
                     </div>
-                    <p class="proyecto-description">
-                        Modelo dimensional y consultas SQL para seguimiento de paquetes.
-                    </p>
-                    <div class="proyecto-features">
-                        <span class="feature-tag">SQL Avanzado</span>
-                        <span class="feature-tag">Data Warehouse</span>
-                        <span class="feature-tag">Reportes</span>
-                    </div>
-                </div>
+                </details>
 
-                <div class="proyecto-card">
-                    <div class="proyecto-header">
+                <details class="proyecto-card proyecto-card--rojo" name="proyectos-destacados">
+                    <summary class="proyecto-carpeta">
                         <h3>Aplicación Geográfica</h3>
+                    </summary>
+                    <div class="proyecto-contenido">
                         <p class="proyecto-tech">Mapbox • JavaScript</p>
+                        <p class="proyecto-description">
+                            Mapas interactivos con integración de APIs.
+                        </p>
+                        <div class="proyecto-features">
+                            <span class="feature-tag">Mapas</span>
+                            <span class="feature-tag">APIs</span>
+                            <span class="feature-tag">Interactivo</span>
+                        </div>
                     </div>
-                    <p class="proyecto-description">
-                        Mapas interactivos con integración de APIs.
-                    </p>
-                    <div class="proyecto-features">
-                        <span class="feature-tag">Mapas</span>
-                        <span class="feature-tag">APIs</span>
-                        <span class="feature-tag">Interactivo</span>
-                    </div>
-                </div>
+                </details>
 
-                <div class="proyecto-card">
-                    <div class="proyecto-header">
+                <details class="proyecto-card proyecto-card--negro" name="proyectos-destacados">
+                    <summary class="proyecto-carpeta">
                         <h3>Automatización DevOps</h3>
+                    </summary>
+                    <div class="proyecto-contenido">
                         <p class="proyecto-tech">Docker • GitHub • CI/CD</p>
+                        <p class="proyecto-description">
+                            Despliegue de proyectos en contenedores y repositorios remotos.
+                        </p>
+                        <div class="proyecto-features">
+                            <span class="feature-tag">Docker</span>
+                            <span class="feature-tag">DevOps</span>
+                            <span class="feature-tag">Automatización</span>
+                        </div>
                     </div>
-                    <p class="proyecto-description">
-                        Despliegue de proyectos en contenedores y repositorios remotos.
-                    </p>
-                    <div class="proyecto-features">
-                        <span class="feature-tag">Docker</span>
-                        <span class="feature-tag">DevOps</span>
-                        <span class="feature-tag">Automatización</span>
-                    </div>
-                </div>
+                </details>
             </div>
         </div>
     </section>
@@ -561,6 +593,6 @@
         </div>
     </footer>
 
-    <script src="script.js?v=blandas-cursiva-1"></script>
+    <script src="js/script.js?v=blandas-cursiva-1"></script>
 </body>
 </html>

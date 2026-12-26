@@ -17,8 +17,8 @@
 
 ### 💻 Archivos de Código
 - [index.html](#indexhtml) - Estructura HTML
-- [styles.css](#stylescss) - Estilos y animaciones
-- [script.js](#scriptjs) - Funcionalidad JavaScript
+- [css/styles.css](#stylescss) - Estilos y animaciones
+- [js/script.js](#scriptjs) - Funcionalidad JavaScript
 - [config.json](#configjson) - Configuración
 - [SNIPPETS_CODIGO.html](#snippets_codehtml) - Código reutilizable
 
@@ -137,7 +137,7 @@
 
 ---
 
-### styles.css
+### css/styles.css
 **Propósito:** Estilos y animaciones  
 **Tamaño:** ~1000 líneas  
 **Contenido:**
@@ -176,7 +176,7 @@
 
 ---
 
-### script.js
+### js/script.js
 **Propósito:** Funcionalidad JavaScript  
 **Tamaño:** ~350 líneas  
 **Contenido:**
@@ -256,8 +256,8 @@
 
 ### Para Desarrolladores
 1. **VERIFICACION.md** - Características completas
-2. Revisa `styles.css` - Arquitectura CSS
-3. Revisa `script.js` - Funcionalidad
+2. Revisa `css/styles.css` - Arquitectura CSS
+3. Revisa `js/script.js` - Funcionalidad
 4. **SNIPPETS_CODIGO.html** - Expansiones futuras
 5. Extiende según necesites
 
@@ -384,8 +384,8 @@ Tienes en tus manos un **CV Web profesional, moderno y completo** que incluye:
 ├── 📄 GUIA_ACTUALIZACIONES.md      ← Cómo personalizar
 ├── 📄 VERIFICACION.md              ← Checklist
 ├── 📄 index.html                   ← Tu sitio web
-├── 🎨 styles.css                   ← Estilos
-├── ⚙️  script.js                    ← Funcionalidad
+├── 🎨 css/styles.css                   ← Estilos
+├── ⚙️  js/script.js                    ← Funcionalidad
 ├── 💻 SNIPPETS_CODIGO.html         ← Código reutilizable
 └── ⚙️  config.json                  ← Configuración
 ```

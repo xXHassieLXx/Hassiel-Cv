@@ -5,7 +5,7 @@ REM Este script abre automaticamente el CV Web
 REM ================================================
 
 REM Obtener la carpeta actual del script
-cd /d "%~dp0"
+cd /d "%~dp0.."
 
 REM Intentar abrir en navegador por defecto
 echo.
@@ -41,14 +41,14 @@ echo  ARCHIVOS DISPONIBLES
 echo ============================================
 echo.
 echo index.html                - Tu sitio web principal
-echo styles.css                - Estilos y animaciones
-echo script.js                 - Funcionalidad JavaScript
-echo README.md                 - Documentacion completa
-echo INICIO_RAPIDO.md          - Guia rapida
-echo GUIA_ACTUALIZACIONES.md   - Como personalizar
-echo VERIFICACION.md           - Checklist de caracteristicas
-echo INDICE.md                 - Indice completo
-echo SNIPPETS_CODIGO.html      - Codigo reutilizable
+echo css\styles.css            - Estilos y animaciones
+echo js\script.js              - Funcionalidad JavaScript
+echo README.md                 - Guia del proyecto
+echo docs\INICIO_RAPIDO.md     - Guia rapida
+echo docs\GUIA_ACTUALIZACIONES.md - Como personalizar
+echo docs\VERIFICACION.md     - Checklist de caracteristicas
+echo docs\INDICE.md           - Indice completo
+echo docs\referencia\SNIPPETS_CODIGO.html - Codigo reutilizable
 echo.
 echo ============================================
 echo.

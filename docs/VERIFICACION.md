@@ -5,8 +5,8 @@
 ```
 CurriculumWeb/
 ├── 📄 index.html              ✅ Estructura principal del sitio
-├── 🎨 styles.css              ✅ Estilos completos y animaciones
-├── ⚙️  script.js               ✅ Funcionalidad e interactividad
+├── 🎨 css/styles.css              ✅ Estilos completos y animaciones
+├── ⚙️  js/script.js               ✅ Funcionalidad e interactividad
 ├── 📖 README.md               ✅ Documentación principal
 ├── 📚 GUIA_ACTUALIZACIONES.md  ✅ Guía de personalizaciones
 ├── 💻 SNIPPETS_CODIGO.html    ✅ Código reutilizable

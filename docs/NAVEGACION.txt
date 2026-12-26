@@ -70,7 +70,7 @@ LEE ESTO PRIMERO: 00_RESUMEN_ENTREGA.txt (Resumen visual de todo)
 │  ├─ CTA y Footer
 │  └─ Integración con CSS y JS
 │
-├─ 🎨 styles.css (20.9 KB)
+├─ 🎨 css/styles.css (20.9 KB)
 │  ├─ Variables CSS personalizables
 │  ├─ Diseño responsive (4 breakpoints)
 │  ├─ Animaciones (8+)
@@ -78,7 +78,7 @@ LEE ESTO PRIMERO: 00_RESUMEN_ENTREGA.txt (Resumen visual de todo)
 │  ├─ Estilos por sección
 │  └─ Media queries
 │
-├─ ⚙️  script.js (9.2 KB)
+├─ ⚙️  js/script.js (9.2 KB)
 │  ├─ Menú hamburguesa
 │  ├─ Scroll reveal
 │  ├─ Smooth scroll
@@ -191,7 +191,7 @@ CAMBIAR TELÉFONO:
   En: Sección de contacto (href y texto)
 
 CAMBIAR COLORES:
-  Abre: styles.css
+  Abre: css/styles.css
   Busca: :root { --primary-color: ... }
   Cambia: Los valores HEX
 
