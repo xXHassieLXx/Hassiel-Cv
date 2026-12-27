@@ -356,7 +356,7 @@ python -m http.server 8000
 - 📍 León, Guanajuato (37109)
 - 📱 477 334 3253
 - 📧 hassiel_am02@outlook.com
-- 🔗 LinkedIn: https://www.linkedin.com/in/hassiel-monjaraz-3195142b3/
+- 🔗 LinkedIn: https://www.linkedin.com/in/victor-hassiel-avila-monjaraz-014141386/
 
 ---
 

@@ -115,7 +115,7 @@ Semestre:    7mo (Diciembre 2026)
 Ubicación:   León, Guanajuato (37109)
 Teléfono:    477 334 3253
 Correo:      hassiel_am02@outlook.com
-LinkedIn:    https://www.linkedin.com/in/hassiel-monjaraz-3195142b3/
+LinkedIn:    https://www.linkedin.com/in/victor-hassiel-avila-monjaraz-014141386/
 Objetivo:    Servicio Social en empresas de tecnología
 ```
 

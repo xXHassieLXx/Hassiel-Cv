@@ -182,7 +182,7 @@ CurriculumWeb/
 - [x] Ubicación: León, Guanajuato (37109)
 - [x] Teléfono: 477 334 3253
 - [x] Correo: hassiel_am02@outlook.com
-- [x] LinkedIn: https://www.linkedin.com/in/hassiel-monjaraz-3195142b3/
+- [x] LinkedIn: https://www.linkedin.com/in/victor-hassiel-avila-monjaraz-014141386/
 - [x] Objetivo: Búsqueda de Servicio Social
 
 ### ✅ HABILIDADES TÉCNICAS LISTADAS
@@ -358,7 +358,7 @@ Shadow: 0 4px 6px rgba(0,0,0,0.1)
 Todos los canales están configurados:
 - ✅ Teléfono: 477 334 3253
 - ✅ Correo: hassiel_am02@outlook.com
-- ✅ LinkedIn: https://www.linkedin.com/in/hassiel-monjaraz-3195142b3/
+- ✅ LinkedIn: https://www.linkedin.com/in/victor-hassiel-avila-monjaraz-014141386/
 
 ---
 

@@ -253,7 +253,7 @@ Este documento te ayudará a mantener tu CV Web actualizado y personalizado.
    - Sección de contacto
 
 ### LinkedIn:
-1. Busca: `https://www.linkedin.com/in/hassiel-monjaraz-3195142b3/`
+1. Busca: `https://www.linkedin.com/in/victor-hassiel-avila-monjaraz-014141386/`
 2. Reemplaza en todos los botones y links
 
 ---
