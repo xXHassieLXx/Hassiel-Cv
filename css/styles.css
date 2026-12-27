@@ -425,19 +425,20 @@ section[id] {
     line-height: 1.3;
 }
 
-.profile-card-spinner {
-    width: 0.75rem;
-    height: 0.75rem;
+.profile-card-status-dot {
+    width: 0.55rem;
+    height: 0.55rem;
     flex: 0 0 auto;
-    border: 2px solid var(--border-color);
-    border-top-color: var(--brand-blue);
-    border-right-color: var(--brand-blue);
     border-radius: 50%;
-    animation: profile-card-spin 800ms linear infinite;
+    background: #20985c;
+    box-shadow: 0 0 0 0 rgb(32 152 92 / 52%);
+    animation: profile-status-pulse 1.6s ease-out infinite;
 }
 
-@keyframes profile-card-spin {
-    to { transform: rotate(1turn); }
+@keyframes profile-status-pulse {
+    70%, 100% {
+        box-shadow: 0 0 0 0.42rem rgb(32 152 92 / 0%);
+    }
 }
 
 .profile-card-caption {
@@ -580,6 +581,14 @@ section[id] {
     50% { transform: translateY(-0.55rem); }
 }
 
+/* Ajusta el tamano de escritorio para conservar la composicion que se aprecia
+   al 90% de zoom del navegador, sin cambiar el zoom ni afectar movil. */
+@media (min-width: 64rem) {
+    html {
+        font-size: 90%;
+    }
+}
+
 @media (max-width: 56rem) {
     .navbar {
         width: min(calc(100% - 1.5rem), 36rem);
@@ -683,7 +692,7 @@ section[id] {
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .profile-card-spinner,
+    .profile-card-status-dot,
     .hero .floating-card,
     .hero .fade-in-delay-1,
     .hero .fade-in-delay-2,
@@ -1111,7 +1120,7 @@ section {
 
 .redes-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 25rem), 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: clamp(1.15rem, 2.75vw, 2.25rem);
 }
 
@@ -1364,9 +1373,21 @@ section {
 
 .proyectos-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 18.5rem), 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     align-items: start;
     gap: clamp(1rem, 2.4vw, 1.75rem);
+}
+
+@media (max-width: 68rem) {
+    .proyectos-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 34rem) {
+    .proyectos-grid {
+        grid-template-columns: 1fr;
+    }
 }
 
 .proyecto-card {
